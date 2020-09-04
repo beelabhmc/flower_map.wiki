@@ -1,0 +1,1 @@
+![Schematic of the Pipeline](https://drive.google.com/uc?export=view&id=1hgzoiElIMx2yR4twNF1Ry-ttVDQY376L)
