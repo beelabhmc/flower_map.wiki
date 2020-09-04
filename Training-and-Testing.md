@@ -4,3 +4,4 @@ Based on the input given it in `config.yml`, the pipeline can be used to either
 3. Test a pre-trained classification model
 4. Do #2 using the model from #1
 5. Do #3 using the model from #1
+6. Do both #4 and #5 at the same time
