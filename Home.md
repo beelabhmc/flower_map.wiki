@@ -6,4 +6,4 @@ Now, what do you want to do?
 * [Understand the pipeline's options](Options)
 * [Understand the pipeline's output](Output)
 * [Visualize our pipeline](Visualize)
-* [Training and testing the pipeline's classifier](Training-and-Testing)
+* [Train and/or test the pipeline's classifier](Training-and-Testing)
