@@ -35,7 +35,7 @@ region1    data/region1
 region2    data/region2
 region3    data/region3    .PNG
 ```
-The `samples.tsv` file has one line for each dataset that you'd like the analyze. The first column is a unique identifier you assign to the dataset. This is used by the pipeline when it creates its output. The second column is the path to the dataset from the root of the project directory. Each column must be separated by a tab.
+The `samples.tsv` file has three tab-separated columns and a line for each dataset that you'd like the analyze. The first column is a unique identifier you assign to the dataset. This is used by the pipeline when it creates its output. Note that it is best to avoid using spaces in your unique identifiers. The second column is the path to the dataset from the root of the project directory.
 
 The third column is optional and denotes the extension of the image files in the dataset's directory. If this is not specified, the most commonly used extension will be used. In our example, the pipeline would default to using `.JPG` for `region3`, since `data/region3` has only one `.PNG` file. But by specifying `.PNG` in our `samples.tsv` file, we are instructing the pipeline to use only the `.PNG` file in `data/region3`.
 
