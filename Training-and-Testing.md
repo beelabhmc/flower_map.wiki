@@ -1,0 +1,6 @@
+Based on the input given it in `config.yml`, the pipeline can be used to either
+1. Train a classifier to recognize plant species
+2. Apply a pre-trained classification model
+3. Test a pre-trained classification model
+4. Do #2 using the model from #1
+5. Do #3 using the model from #1
