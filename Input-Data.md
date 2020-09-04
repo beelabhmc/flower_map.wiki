@@ -2,29 +2,30 @@ Our pipeline uses overlapping drone imagery taken by a Phantom DJI Drone. There 
 
 Note first that the pipeline expects that you have drone images from each region surveyed by the drone in separate directories like this
 ```
-flower_map
+flower_map/
 ├── config.yml
-├── data
+├── data/
+|   ├── models/
 |   ├── samples.tsv
-|   ├── region1
+|   ├── region1/
 |   |   ├── DJI_001.JPG
 |   |   ├── DJI_002.JPG
 |   |   ├── DJI_003.JPG
-|   ├── region2
+|   ├── region2/
 |   |   ├── DJI_001.PNG
 |   |   ├── DJI_002.PNG
 |   |   ├── DJI_003.PNG
-|   ├── region3
+|   ├── region3/
 |   |   ├── DJI_001.JPG
 |   |   ├── DJI_002.PNG
 |   |   ├── DJI_003.JPG
-├── envs
+├── envs/
 ├── LICENSE
 ├── metashape.lic
-├── out
+├── out/
 ├── README.md
 ├── run.bash
-├── scripts
+├── scripts/
 ├── Snakefile
 ```
 We've placed all of our data in a `data/` folder within the project root. If you're data exists in a separate place on your filesystem, you can symlink it to the `data/` directory or symlink the `data/` directory itself. You may even choose not to have a `data/` directory at all. The only requirement is that each region has its own directory of drone image files.
