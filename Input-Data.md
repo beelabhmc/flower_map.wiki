@@ -42,4 +42,5 @@ The third column is optional and denotes the extension of the image files in the
 
 Once you're done constructing your `samples.tsv` file, you should specify the path to it in your `config.yml` configuration file.
 
-It is best to specify all of your datasets in `samples.tsv` even if you only plan to use a few of them at first. A separate configuration option in `config.yml` called `SAMP_NAMES` allows you to use only a subset of the datasets at once.
+## `SAMP_NAMES`
+It is best to specify all of your datasets in `samples.tsv` even if you only plan to use a few of them at first. A separate configuration option in `config.yml` called `SAMP_NAMES` allows you to use only a subset of the datasets at once. Just specify the subset of dataset IDs that you'd like to use in a list that you pass to `SAMP_NAMES`. If you'd like to use all of the datasets, set `SAMP_NAMES` to a falsey value.
