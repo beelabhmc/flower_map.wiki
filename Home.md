@@ -1,7 +1,7 @@
 # Getting Started
 Follow the steps in [our README](https://github.com/beelabhmc/flower_map) to install and setup the pipeline.
 
-# Table of Contents
+# The contents of this Wiki
 ### [Set up input data for the pipeline](Input-Data)
 ### [Understand the pipeline's options](Options)
 ### [Understand the pipeline's output](Output)
