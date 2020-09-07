@@ -1,4 +1,4 @@
-Our pipeline uses overlapping drone imagery taken by a Phantom DJI Drone. There are several different ways to provide this input data to the pipeline. As a preliminary example, we will illustrate the most simple directory structure.
+Our pipeline uses overlapping drone imagery taken by a Phantom DJI Drone. There are several different ways to provide this input data to the pipeline. For this example, we will just illustrate the most simple directory structure.
 
 Note first that the pipeline expects that you have drone images from each region surveyed by the drone in separate directories like this
 ```
