@@ -28,7 +28,7 @@ flower_map/
 ├── scripts/
 ├── Snakefile
 ```
-We've placed all of our data in a `data/` folder within the project root. If you're data exists in a separate place on your filesystem, you can symlink it to the `data/` directory or symlink the `data/` directory itself. You may even choose not to have a `data/` directory at all. The only requirement is that each region must have its own directory of drone image files.
+We've placed all of our data in a `data/` folder within the project root. If your data exists in a separate place on your filesystem, you can symlink it to the `data/` directory or symlink the `data/` directory itself. You may even choose not to have a `data/` directory at all. The only requirement is that each region must have its own directory of drone image files.
 
 Inside the `data/` directory, we created a `samples.tsv` file describing the paths to these datasets:
 ```
