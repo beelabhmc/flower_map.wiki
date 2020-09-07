@@ -1,4 +1,4 @@
-The pipeline has three key options in its `config.yml`. Any other options in the `config.yml` (that aren't here) are explained in the other pages of this wiki.
+The pipeline has three key options in its `config.yml`. All of the other options in the `config.yml` are explained in the other pages of this wiki.
 
 ## `parallel`
 The pipeline runs two different strategies: the traditional and the experimental strategy. You can read more about them [here](/Visualize). If the `parallel` config option is set to true, the experimental strategy will be used. Otherwise, the traditional one will be used. We currently recommend using the experimental strategy because it has substantial improvements in runtime, memory usage, and classification accuracy, compared to the traditional strategy.
