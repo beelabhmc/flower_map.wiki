@@ -1,6 +1,7 @@
 The pipeline's final output is a map of the plants it detected in your drone images, overlaid on top of the orthomosaic and colored according to the species that the pipeline assigned to them. This file will have the path `<output_dir>/<dataset_ID>/map-exp.tiff` (or `<output_dir>/<dataset_ID>/map-exp.tiff` if running the traditional strategy)
 
 However, there are several intermediary directories and files that are also output by the pipeline.
+Note that the files that you see when you execute the pipeline may be only a subset of this list, depending on how you execute it.
 
 ## Traditional strategy
 - `stitch` - the output of the stitching step: a high-quality orthomosaic and a Metashape project file
@@ -12,6 +13,7 @@ However, there are several intermediary directories and files that are also outp
 - `train` - training data and the results of training the classifier: a trained random forest model and the random forest importance of each feature
 - `test` - testing data and the results of testing the classifier
 - `classify/ortho.tsv` - final species classifications for each segment from the orthomosaic
+- `segments-map.tiff` - a visualization of the outputs of the segmentation steps in the pipeline
 - `map.tiff` - a visualization of the outputs of the segmentation and classification steps of the pipeline
 
 ## Experimental strategy
@@ -28,6 +30,7 @@ However, there are several intermediary directories and files that are also outp
 - `test-exp` - testing data and the results of testing the classifier
 - `classify` - the result of applying the classifier on the segments from each drone image
 - `results.tsv` - final species classifications for each segment
+- `segments-map-exp.tiff` - a visualization of the outputs of the segmentation steps in the pipeline
 - `map-exp.tiff` - a visualization of the outputs of the segmentation and classification steps of the pipeline
 
 ## Both strategies
