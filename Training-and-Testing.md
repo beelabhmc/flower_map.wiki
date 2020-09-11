@@ -44,6 +44,8 @@ Assuming your output directory is `out` and you'd like to create a truth set for
 A `model.rda` file contains a pre-trained random forest classifier. This classifier is used by the pipeline to classify plants by their species. It can be applied to (or tested on) any other dataset so long as the features are the same.
 ## the `model` config option
 This is the path to a pre-trained model, which will be used by the pipeline to predict the species of the segments in your datasets.
+## Creating a model
+Follow [these directions to create a trained classifier](#1-train-a-classifier-to-recognize-plant-species-for-the-region1-dataset). The model will appear in [the output](#training). You should copy the model somewhere else (like the recommended [`data/` directory](Input-Data)) before using it in your config file.
 
 # Scenarios
 ## 1. Train a classifier to recognize plant species for the `region1` dataset
