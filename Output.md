@@ -35,3 +35,5 @@ Note that the files that you see when you execute the pipeline may be only a sub
 
 ## Both strategies
 - `benchmark` - contains benchmarking files for every step in the pipeline
+- `log` - the basic snakemake log of completed rules; an abridged summary of the pipeline's progress and any errors
+- `qlog` - a more detailed log of the progress of each rule and the reasons for any errors
