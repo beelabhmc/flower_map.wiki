@@ -10,8 +10,8 @@ Note that the files that you see when you execute the pipeline may be only a sub
 - `segments.json` - the output of the segmentation steps for the orthomosaic: polygons (ie segments) representing the shapes of each plant in the orthomosaic
 - `features` - machine learning features for every segment in the orthomosaic
 - `truth_data.tsv` - truth data for training/testing the classifier
-- `train` - training data and the results of training the classifier: a trained random forest model and the random forest importance of each feature
-- `test` - testing data and the results of testing the classifier
+- [`train`](Training-and-Testing#training) - training data and the results of training the classifier: a trained random forest model and the random forest importance of each feature
+- [`test`](Training-and-Testing#testing) - testing data and the results of testing the classifier
 - `classify/ortho.tsv` - final species classifications for each segment from the orthomosaic
 - `segments-map.tiff` - a visualization of the outputs of the segmentation steps in the pipeline
 - `map.tiff` - a visualization of the outputs of the segmentation and classification steps of the pipeline
@@ -26,8 +26,8 @@ Note that the files that you see when you execute the pipeline may be only a sub
 - `features-exp` - machine learning features for every segment in every drone image
 - `truth_data-exp` - truth data for testing the classifier
 - `truth_data-exp.tsv` - truth data for training/testing the classifier
-- `train-exp` - training data and the results of training the classifier: a trained random forest model and the random forest importance of each feature
-- `test-exp` - testing data and the results of testing the classifier
+- [`train-exp`](Training-and-Testing#training) - training data and the results of training the classifier: a trained random forest model and the random forest importance of each feature
+- [`test-exp`](Training-and-Testing#testing) - testing data and the results of testing the classifier
 - `classify` - the result of applying the classifier on the segments from each drone image
 - `results.tsv` - final species classifications for each segment
 - `segments-map-exp.tiff` - a visualization of the outputs of the segmentation steps in the pipeline
