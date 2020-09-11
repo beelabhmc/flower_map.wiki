@@ -19,7 +19,7 @@ flower_map/
 |   |   ├── DJI_001.JPG
 |   |   ├── DJI_002.PNG
 |   |   ├── DJI_003.JPG
-...
+... (not shown: the rest of the files in this repository)
 ```
 We've placed all of our data in a `data/` folder within the project root. If your data exists in a separate place on your filesystem, you can symlink it to the `data/` directory or symlink the `data/` directory itself. You may even choose not to have a `data/` directory at all. The only requirement is that each region must have its own directory of drone image files.
 
