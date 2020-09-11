@@ -38,4 +38,8 @@ Once you're done constructing your `samples.tsv` file, you should specify the pa
 ## `SAMP_NAMES`
 It is best to specify all of your datasets in the `samples.tsv` file even if you only plan to use a few of them at first. A separate configuration option in `config.yml` called `SAMP_NAMES` allows you to use only a subset of the datasets at once.
 
-`SAMP_NAMES` should be set to a list of dataset IDs. If you'd like to use all of the datasets in the `samples.tsv` file, set `SAMP_NAMES` to a falsey value.
+`SAMP_NAMES` should be set to a list of dataset IDs like this
+```
+SAMP_NAMES: [region1, region3]
+```
+If you'd like to use all of the datasets in the `samples.tsv` file, set `SAMP_NAMES` to a falsey value.
