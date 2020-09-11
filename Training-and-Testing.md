@@ -40,7 +40,8 @@ Assuming your output directory is `out` and you'd like to create a truth set for
 3. Provide [the path to the truth set file](#the-truth-config-option) in your `config.yml`
 
 # Models
-A `model.rda` file contains a pre-trained random forest classifier. It can be applied to (or tested on) any other dataset so long as the features are the same.
+## What is a model?
+A `model.rda` file contains a pre-trained random forest classifier. This classifier is used by the pipeline to classify plants by their species. It can be applied to (or tested on) any other dataset so long as the features are the same.
 ## the `model` config option
 This is the path to a pre-trained model, which will be used by the pipeline to predict the species of the segments in your datasets.
 
@@ -65,3 +66,17 @@ This is the path to a pre-trained model, which will be used by the pipeline to p
 1. [Create a truth set for `region1`](#Creating-a-truth-set)
 2. Provide the pre-trained model in the `model` config option
 3. Run the pipeline
+
+# Outputs
+## Training
+The output of the training steps will appear in [`train/` (or `train-exp/` if running the experimental strategy)](Output). There are a few files in this directory:
+1. `model.rda` - the trained classifier
+2. `training_data.tsv` - the data that was used to train the model
+3. `variable_importance.tsv` - the random forest importance of each feature in the training data
+## Testing
+The output of the test steps will appear in [`test/` (or `test-exp/` if running the experimental strategy)](Output). There are a few files in this directory:
+1. `results.pdf` - a precision/recall curve for the classifier
+2. `statistics.tsv` - the points of the precision/recall curve
+3. `metrics.tsv` - some performance metrics for the classifier: precision, recall, f-beta, auroc, avg pr, support
+4. `testing_data` - the data that was used to test the model
+5. `classify/` - the species labels and probabilities of every segment in the test data
