@@ -14,7 +14,7 @@ This is all done through two different configuration parameters in `config.yml`:
 ## What is a truth set?
 A "truth set" is a set of manually created labels for each segment in a dataset. More specifically, a truth set for a dataset of segmented plants would consist of an integer for each segmented plant indicating its species type (called a __species label__). For example, if buckwheat is the only species of flowering plant in a dataset of 30 segmented plants, then the truth set for that dataset would consist of 30 species labels, each either `0` for "non-flowering" or `1` for "buckwheat". You will need to create a truth set for each dataset that you would like to train or test.
 ## What is the format of a truth set?
-A truth set is a tab-delimited file containing two columns: 1) the ID of each segment and 2) the species label.
+A truth set is a tab-delimited file containing _only_ two columns: 1) the ID of each segment and 2) the species label.
 Both columns should be integers. The segment IDs should correspond with those in the json segments file or in [the segments map](#Creating-a-truth-set).
 ## the `truth` config option
 You can specify truth sets for one or more of your datasets via the `truth` config option in `config.yml`.
